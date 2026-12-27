@@ -1,52 +1,70 @@
 # 안녕하세요! 👋
 
-### AI·데이터 기반 서비스 개발을 공부하고 프로젝트로 구현하고 있습니다.
+### 웹·AI 서비스 개발자
 
-Python을 활용한 데이터 수집·분석부터 머신러닝과 AI API를 활용한 웹 서비스 개발까지 경험하고 있습니다. 단순히 모델이나 기능을 만드는 데 그치지 않고, 실제 사용자 화면과 연결하고 오류·예외 상황을 개선하는 과정에 관심이 있습니다.
+AI와 데이터를 실제 웹 서비스 기능으로 연결하고, 사용자가 활용할 수 있는 기능으로 구현하는 개발자입니다.
 
-📚 **포트폴리오:** [Notion에서 보기](https://truthful-surf-35f.notion.site/AI-40c6d9f6c5f581a883ddcf73f791846d)
+Python 데이터 처리부터 머신러닝, AI API 연동, React·FastAPI 기반 웹 서비스 개발까지 팀 프로젝트를 경험했습니다. 기능 구현뿐 아니라 중복 요청, 예외 상황, 사용자 화면까지 고려하며 개발합니다.
+
+📚 **Portfolio:** [Notion 포트폴리오](https://truthful-surf-35f.notion.site/AI-40c6d9f6c5f581a883ddcf73f791846d)
 
 ## 🛠️ Tech Stack
 
-- **Language / Data:** Python, Pandas, SQL, JSON, CSV
-- **AI / ML:** Scikit-learn, K-Means, YOLO-World, OpenAI API
+- **Language & Data:** Python, JavaScript, Pandas, JSON, CSV
+- **AI & ML:** YOLO-World, Scikit-learn, K-Means, OpenAI API
 - **Backend:** FastAPI, Flask, SQLAlchemy
-- **Frontend:** React, JavaScript, HTML, CSS
-- **Database:** PostgreSQL, SQLite (테스트)
-- **Collaboration / Deployment:** Git, GitHub, Docker
+- **Frontend:** React, HTML, CSS, Vite
+- **Database & Tools:** PostgreSQL, SQLite, Git, GitHub, Docker
 
-> 위 기술은 프로젝트 및 학습 과정에서 사용한 기술이며, 기술별 숙련도가 동일하다는 의미는 아닙니다.
+> 프로젝트에서 실제 사용한 기술을 기준으로 정리했습니다.
 
 ## 🚀 Projects
 
-### 🌱 우리텃밭 — AI 재배 관리 서비스
+### 🎨 01. Mood Code — 공간 이미지 기반 상품 탐색 서비스
 
-작물 재배 일정과 기록, 사진 기반 AI 상세 진단을 제공하는 팀 프로젝트입니다.
+**2026.08 · 4인 팀 프로젝트**
 
-**개인 기여:** AI 상세 진단 프론트엔드·백엔드, 진단 요청 중복 방지, 일일 무료 횟수 및 결과 복구 처리.
+공간 이미지 속 가구와 소품을 탐색하고 실제 상품 정보로 연결하는 웹 서비스입니다.
 
-[팀 GitHub](https://github.com/3rdTeamProject/team-project4) · [프로젝트 상세](https://truthful-surf-35f.notion.site/40e6d9f6c5f581839aa9fd0b4b2344b5) · [서비스](https://woori-garden.duckdns.org/)
+- **Tech:** Python, Flask, YOLO-World, HTML, CSS, JavaScript
+- **My Contribution:** 프론트엔드 UI·CSS 공동 개선, 객체탐지 좌표와 상품 정보 연동
+- **Key Implementation:** 객체탐지 Bounding Box 좌표를 백분율로 변환해 이미지 위 상품 핫스팟 구현
 
-### ⚽ FC Online — 경기 데이터 기반 플레이 스타일 분석
+[GitHub](https://github.com/rhrlfdnd/MBC_Mini_Project) · [Notion 상세 보기](https://app.notion.com/p/40e6d9f6c5f5819283ded2a2763c34db)
 
-NEXON Open API 경기 데이터를 전처리하고 K-Means를 활용해 플레이 유형을 분석한 팀 프로젝트입니다.
+### ⚽ 02. FC Online — 경기 데이터 기반 플레이 스타일 분석
 
-**개인 기여:** 경기 데이터 수집·변환·전처리, Feature 생성·정제, 플레이 스타일 군집 분석 및 모델 수정. 데이터 수집·변환은 팀원들과도 공동 수행했습니다.
+**2026.09 · 4인 팀 프로젝트**
 
-[팀 프로젝트 코드](https://github.com/kimkun95/project03) · [프로젝트 상세](https://truthful-surf-35f.notion.site/40e6d9f6c5f5816686b8d23921f7936f)
+NEXON Open API 경기 데이터를 분석해 플레이 행동을 유형별로 분류하는 프로젝트입니다.
 
-### 🎨 Mood Code — 이미지 기반 상품 탐색 서비스
+- **Tech:** Python, Pandas, Scikit-learn, K-Means, Streamlit
+- **My Contribution:** 경기 데이터 수집·전처리, Feature 생성·정제, 군집 분석 및 모델 수정
+- **Key Implementation:** 패스·헤딩·슛 위치를 별도 분석 축으로 나누어 플레이 패턴 군집화
 
-원하는 공간 분위기를 선택하고 이미지 속 상품 핫스팟을 통해 실제 상품을 탐색하는 팀 프로젝트입니다.
+[GitHub](https://github.com/kimkun95/project03) · [Notion 상세 보기](https://app.notion.com/p/40e6d9f6c5f5816686b8d23921f7936f)
 
-**개인 기여:** 프론트엔드 UI·CSS 공동 작업, YOLO-World 탐지 좌표와 상품 정보를 연결하는 핫스팟 기능.
+### 🌱 03. 우리텃밭 — AI 기반 재배 관리 서비스
 
-[개인 GitHub 저장소](https://github.com/rhrlfdnd/MBC_Mini_Project) · [프로젝트 상세](https://truthful-surf-35f.notion.site/40e6d9f6c5f5819283ded2a2763c34db) · [서비스](https://mood-code-latest.onrender.com/)
+**2026.10–11 · 최종 팀 프로젝트 · 우수 프로젝트 선정**
 
-## 📖 Learning & Practice
+작물 재배 관리와 사진 기반 AI 진단 기능을 제공하는 웹 서비스입니다.
 
-별도의 공개 저장소에는 Python, OpenAI API, 데이터 분석 및 웹 개발 학습·실습 기록을 보관하고 있습니다. 대표 팀 프로젝트의 최종 결과물과는 구분합니다.
+- **Tech:** React, FastAPI, PostgreSQL, OpenAI GPT-4.1-mini
+- **My Contribution:** AI 상세 진단 프론트엔드·백엔드 및 진단 API 구현
+- **Key Implementation:** 일일 무료 3회 제한, Idempotency-Key 기반 중복 요청 방지, 요청 상태 및 결과 복구
+- **Verification:** 로컬 모의 기반 자동화 테스트 158개 통과
 
----
+[Team GitHub](https://github.com/3rdTeamProject/team-project4) · [Notion 상세 보기](https://app.notion.com/p/40e6d9f6c5f581839aa9fd0b4b2344b5)
 
-📌 **더 자세한 기술 구현·문제 해결 과정은 [Notion 포트폴리오](https://truthful-surf-35f.notion.site/AI-40c6d9f6c5f581a883ddcf73f791846d)에서 확인할 수 있습니다.**
+## 📖 Education
+
+- 기업맞춤형 AI+X 융복합 인재 양성 과정
+- 국민대학교 건설시스템공학부
+
+## 📫 Contact
+
+- **GitHub:** [github.com/rhrlfdnd](https://github.com/rhrlfdnd)
+- **Email:** rhrlfdnd1995@gmail.com
+
+자세한 구현 과정과 기술적 문제 해결 경험은 Notion 포트폴리오에서 확인할 수 있습니다.
